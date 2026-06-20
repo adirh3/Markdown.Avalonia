@@ -16,7 +16,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Avalonia" Version="$(AvaloniaVersion)" />
+    <ProjectReference Include="..\..\Avalonia\packages\Avalonia\Avalonia.csproj" />
   </ItemGroup>
 
 </Project>
