@@ -4,6 +4,7 @@ using AvaloniaEdit;
 using System;
 using System.Collections.Generic;
 using Avalonia;
+using Avalonia.Input.Platform;
 using Markdown.Avalonia.SyntaxHigh.Extensions;
 using ColorDocument.Avalonia;
 using System.Text;

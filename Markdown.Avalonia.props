@@ -22,7 +22,7 @@
     <AvaloniaVersion>11.0.0</AvaloniaVersion>
     <DemoAvaloniaVersion>11.0.5</DemoAvaloniaVersion>
     <EnableAvaloniaEdit>enabled</EnableAvaloniaEdit>
-    <AvaloniaEditVersion>11.0.0</AvaloniaEditVersion>
+    <AvaloniaEditVersion>12.0.0</AvaloniaEditVersion>
     <AvaloniaSvgVersion>11.0.0</AvaloniaSvgVersion>
   </PropertyGroup>
 
@@ -38,5 +38,4 @@
   </PropertyGroup>
 
 </Project>
-
 

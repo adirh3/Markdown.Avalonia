@@ -10,8 +10,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Avalonia" Version="$(TestAvaloniaVersion)" />
-    <PackageReference Include="Avalonia.Desktop" Version="$(TestAvaloniaVersion)" />
+    <ProjectReference Include="..\..\..\Avalonia\packages\Avalonia\Avalonia.csproj" />
+    <ProjectReference Include="..\..\..\Avalonia\src\Avalonia.Desktop\Avalonia.Desktop.csproj" />
   </ItemGroup>
 
   <ItemGroup>
