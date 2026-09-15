@@ -173,7 +173,7 @@
       <RowDefinition />
     </Grid.RowDefinitions>
   </Grid>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <c:CTextBlock Classes="Paragraph">
     <c:CRun Text="Pluses tight:" />
   </c:CTextBlock>
@@ -250,7 +250,7 @@
       <RowDefinition />
     </Grid.RowDefinitions>
   </Grid>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <c:CTextBlock Classes="Paragraph">
     <c:CRun Text="Minuses tight:" />
   </c:CTextBlock>
@@ -1004,7 +1004,7 @@
       <RowDefinition />
     </Grid.RowDefinitions>
   </Grid>
-  <ma2:Rule BoldLineWidth="2" Classes="TwoLines" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,TwoLines" />
   <Grid Classes="List" xmlns="">
     <c:CTextBlock Classes="ListMarker" Grid.Column="0" Grid.Row="0">
       <c:CRun Text="i." />
@@ -1022,7 +1022,7 @@
       <RowDefinition />
     </Grid.RowDefinitions>
   </Grid>
-  <ma2:Rule BoldLineWidth="2" Classes="TwoLines" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,TwoLines" />
   <Grid Classes="List" xmlns="">
     <c:CTextBlock Classes="ListMarker" Grid.Column="0" Grid.Row="0">
       <c:CRun Text="i." />
@@ -1040,11 +1040,11 @@
       <RowDefinition />
     </Grid.RowDefinitions>
   </Grid>
-  <ma2:Rule BoldLineWidth="2" Classes="TwoLines" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,TwoLines" />
   <c:CTextBlock Classes="Paragraph">
     <c:CRun Text="iiii, one" />
   </c:CTextBlock>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <Grid Classes="List" xmlns="">
     <c:CTextBlock Classes="ListMarker" Grid.Column="0" Grid.Row="0">
       <c:CRun Text="•" />
@@ -1062,7 +1062,7 @@
       <RowDefinition />
     </Grid.RowDefinitions>
   </Grid>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <Grid Classes="List" xmlns="">
     <c:CTextBlock Classes="ListMarker" Grid.Column="0" Grid.Row="0">
       <c:CRun Text="•" />
@@ -1080,7 +1080,7 @@
       <RowDefinition />
     </Grid.RowDefinitions>
   </Grid>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <Grid Classes="List" xmlns="">
     <c:CTextBlock Classes="ListMarker" Grid.Column="0" Grid.Row="0">
       <c:CRun Text="•" />
@@ -1089,7 +1089,7 @@
       <c:CTextBlock Classes="Paragraph">
         <c:CRun Text="one" />
       </c:CTextBlock>
-      <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+      <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
     </StackPanel>
     <c:CTextBlock Classes="ListMarker" Grid.Column="0" Grid.Row="1">
       <c:CRun Text="•" />
@@ -1183,7 +1183,7 @@
   <c:CTextBlock Classes="Heading2">
     <c:CRun Text="head" />
   </c:CTextBlock>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <Grid Classes="List" xmlns="">
     <c:CTextBlock Classes="ListMarker" Grid.Column="0" Grid.Row="0">
       <c:CRun Text="•" />
@@ -1192,7 +1192,7 @@
       <c:CTextBlock Classes="Paragraph">
         <c:CRun Text="one" />
       </c:CTextBlock>
-      <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+      <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
     </StackPanel>
     <c:CTextBlock Classes="ListMarker" Grid.Column="0" Grid.Row="1">
       <c:CRun Text="•" />

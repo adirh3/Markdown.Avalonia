@@ -16,7 +16,7 @@
       <c:CRun Text=" asdf" />
     </c:CHyperlink>
   </c:CTextBlock>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <c:CTextBlock Classes="Heading2">
     <c:CRun Text="Html style" />
   </c:CTextBlock>
@@ -25,7 +25,7 @@
       <c:CRun Text="![](https://img.shields.io/nuget/v/AssemblyInfoHelper.svg) asdf *asdf* asdf" />
     </c:CHyperlink>
   </c:CTextBlock>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <Border Classes="Table" xmlns="">
     <Border.Child>
       <Grid Classes="Table">
@@ -68,7 +68,7 @@
       </Grid>
     </Border.Child>
   </Border>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <Border Classes="Table" xmlns="">
     <Border.Child>
       <Grid Classes="Table">

@@ -31,7 +31,7 @@
       <c:CTextBlock>
         <c:CInlineUIContainer>
           <c:CInlineUIContainer.Content>
-            <RadioButton IsEnabled="False" Classes=":unchecked,:disabled" />
+            <RadioButton IsEnabled="False" Classes=":empty,:unchecked,:disabled" />
           </c:CInlineUIContainer.Content>
         </c:CInlineUIContainer>
         <c:CRun Text="ねむい" />
@@ -47,7 +47,7 @@
       <RowDefinition />
     </Grid.RowDefinitions>
   </Grid>
-  <ma2:Rule BoldLineWidth="2" Classes="Single,RuleSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single,RuleSingle" />
   <Grid xmlns="">
     <c:CTextBlock Classes="ListMarker" Grid.Column="0" Grid.Row="0">
       <c:CRun Text="・" />
@@ -79,7 +79,7 @@
       <c:CTextBlock>
         <c:CInlineUIContainer>
           <c:CInlineUIContainer.Content>
-            <RadioButton IsEnabled="False" Classes=":unchecked,:disabled" />
+            <RadioButton IsEnabled="False" Classes=":empty,:unchecked,:disabled" />
           </c:CInlineUIContainer.Content>
         </c:CInlineUIContainer>
         <c:CRun Text="ねむい" />
@@ -95,7 +95,7 @@
       <RowDefinition />
     </Grid.RowDefinitions>
   </Grid>
-  <ma2:Rule BoldLineWidth="2" Classes="Single,RuleSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single,RuleSingle" />
   <Grid xmlns="">
     <c:CTextBlock Classes="ListMarker" Grid.Column="0" Grid.Row="0">
       <c:CRun Text="12." />
@@ -127,7 +127,7 @@
       <c:CTextBlock>
         <c:CInlineUIContainer>
           <c:CInlineUIContainer.Content>
-            <RadioButton IsEnabled="False" Classes=":unchecked,:disabled" />
+            <RadioButton IsEnabled="False" Classes=":empty,:unchecked,:disabled" />
           </c:CInlineUIContainer.Content>
         </c:CInlineUIContainer>
         <c:CRun Text="ねむい" />

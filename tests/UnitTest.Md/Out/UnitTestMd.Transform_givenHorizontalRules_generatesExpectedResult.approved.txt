@@ -3,10 +3,10 @@
   <c:CTextBlock Classes="Paragraph">
     <c:CRun Text="Dashes:" />
   </c:CTextBlock>
-  <ma2:Rule BoldLineWidth="2" Classes="Single" />
-  <ma2:Rule BoldLineWidth="2" Classes="Single" />
-  <ma2:Rule BoldLineWidth="2" Classes="Single" />
-  <ma2:Rule BoldLineWidth="2" Classes="Single" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single" />
   <Border Classes="CodeBlock" xmlns="">
     <Border.Child>
       <ScrollViewer Classes="CodeBlock">
@@ -16,10 +16,10 @@
       </ScrollViewer>
     </Border.Child>
   </Border>
-  <ma2:Rule BoldLineWidth="2" Classes="Single" />
-  <ma2:Rule BoldLineWidth="2" Classes="Single" />
-  <ma2:Rule BoldLineWidth="2" Classes="Single" />
-  <ma2:Rule BoldLineWidth="2" Classes="Single" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single" />
   <Border Classes="CodeBlock" xmlns="">
     <Border.Child>
       <ScrollViewer Classes="CodeBlock">
@@ -32,10 +32,10 @@
   <c:CTextBlock Classes="Paragraph">
     <c:CRun Text="Asterisks:" />
   </c:CTextBlock>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <Border Classes="CodeBlock" xmlns="">
     <Border.Child>
       <ScrollViewer Classes="CodeBlock">
@@ -45,10 +45,10 @@
       </ScrollViewer>
     </Border.Child>
   </Border>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <Border Classes="CodeBlock" xmlns="">
     <Border.Child>
       <ScrollViewer Classes="CodeBlock">
@@ -58,19 +58,19 @@
       </ScrollViewer>
     </Border.Child>
   </Border>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <c:CTextBlock Classes="Paragraph">
     <c:CRun Text="Underscores:" />
   </c:CTextBlock>
-  <ma2:Rule BoldLineWidth="2" Classes="BoldWithSingle" />
-  <ma2:Rule BoldLineWidth="2" Classes="BoldWithSingle" />
-  <ma2:Rule BoldLineWidth="2" Classes="BoldWithSingle" />
-  <ma2:Rule BoldLineWidth="2" Classes="BoldWithSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,BoldWithSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,BoldWithSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,BoldWithSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,BoldWithSingle" />
   <Border Classes="CodeBlock" xmlns="">
     <Border.Child>
       <ScrollViewer Classes="CodeBlock">
@@ -80,10 +80,10 @@
       </ScrollViewer>
     </Border.Child>
   </Border>
-  <ma2:Rule BoldLineWidth="2" Classes="BoldWithSingle" />
-  <ma2:Rule BoldLineWidth="2" Classes="BoldWithSingle" />
-  <ma2:Rule BoldLineWidth="2" Classes="BoldWithSingle" />
-  <ma2:Rule BoldLineWidth="2" Classes="BoldWithSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,BoldWithSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,BoldWithSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,BoldWithSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,BoldWithSingle" />
   <Border Classes="CodeBlock" xmlns="">
     <Border.Child>
       <ScrollViewer Classes="CodeBlock">

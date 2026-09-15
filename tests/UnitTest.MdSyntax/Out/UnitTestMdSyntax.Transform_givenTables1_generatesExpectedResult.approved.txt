@@ -721,7 +721,7 @@
       </Grid>
     </Border.Child>
   </Border>
-  <ma2:Rule BoldLineWidth="2" Classes="Single" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single" />
   <Border Classes="Table" xmlns="">
     <Border.Child>
       <Grid Classes="Table">
@@ -964,7 +964,7 @@
       </Grid>
     </Border.Child>
   </Border>
-  <ma2:Rule BoldLineWidth="2" Classes="Single" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single" />
   <Border Classes="Table" xmlns="">
     <Border.Child>
       <Grid Classes="Table">
@@ -1031,7 +1031,7 @@
       </Grid>
     </Border.Child>
   </Border>
-  <ma2:Rule BoldLineWidth="2" Classes="Single" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single" />
   <Border Classes="Table" xmlns="">
     <Border.Child>
       <Grid Classes="Table">

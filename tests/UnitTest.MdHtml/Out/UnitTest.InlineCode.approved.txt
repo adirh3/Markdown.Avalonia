@@ -11,7 +11,7 @@
     </c:CCode>
     <c:CRun Text="." />
   </c:CTextBlock>
-  <ma2:Rule BoldLineWidth="2" Classes="Single,RuleSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single,RuleSingle" />
   <c:CTextBlock>
     <c:CCode Classes="CodeSpan">
       <c:CRun Text="Apple trees " />

@@ -173,7 +173,7 @@
       <RowDefinition />
     </Grid.RowDefinitions>
   </Grid>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <c:CTextBlock Classes="Paragraph">
     <c:CRun Text="Pluses tight:" />
   </c:CTextBlock>
@@ -250,7 +250,7 @@
       <RowDefinition />
     </Grid.RowDefinitions>
   </Grid>
-  <ma2:Rule BoldLineWidth="2" Classes="Bold" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Bold" />
   <c:CTextBlock Classes="Paragraph">
     <c:CRun Text="Minuses tight:" />
   </c:CTextBlock>

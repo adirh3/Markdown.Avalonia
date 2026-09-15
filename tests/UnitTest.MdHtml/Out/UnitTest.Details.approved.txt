@@ -45,7 +45,7 @@
       </StackPanel>
     </Expander.Header>
   </Expander>
-  <ma2:Rule BoldLineWidth="2" Classes="Single,RuleSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single,RuleSingle" />
   <Expander IsExpanded="True" Classes=":down,:expanded" xmlns="">
     <Expander.Content>
       <StackPanel>
@@ -88,7 +88,7 @@
       </StackPanel>
     </Expander.Header>
   </Expander>
-  <ma2:Rule BoldLineWidth="2" Classes="Single,RuleSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single,RuleSingle" />
   <Expander IsExpanded="False" Classes=":down" xmlns="">
     <Expander.Content>
       <StackPanel>

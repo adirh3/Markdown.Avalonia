@@ -7,7 +7,7 @@
       </c:CInlineUIContainer.Content>
     </c:CInlineUIContainer>
   </c:CTextBlock>
-  <ma2:Rule BoldLineWidth="2" Classes="Single,RuleSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single,RuleSingle" />
   <c:CTextBlock>
     <c:CInlineUIContainer>
       <c:CInlineUIContainer.Content>
@@ -15,7 +15,7 @@
       </c:CInlineUIContainer.Content>
     </c:CInlineUIContainer>
   </c:CTextBlock>
-  <ma2:Rule BoldLineWidth="2" Classes="Single,RuleSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single,RuleSingle" />
   <c:CTextBlock>
     <c:CInlineUIContainer>
       <c:CInlineUIContainer.Content>
@@ -23,7 +23,7 @@
       </c:CInlineUIContainer.Content>
     </c:CInlineUIContainer>
   </c:CTextBlock>
-  <ma2:Rule BoldLineWidth="2" Classes="Single,RuleSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single,RuleSingle" />
   <c:CTextBlock>
     <c:CInlineUIContainer>
       <c:CInlineUIContainer.Content>
@@ -31,5 +31,5 @@
       </c:CInlineUIContainer.Content>
     </c:CInlineUIContainer>
   </c:CTextBlock>
-  <ma2:Rule BoldLineWidth="2" Classes="Single,RuleSingle" />
+  <ma2:Rule BoldLineWidth="2" Classes=":empty,Single,RuleSingle" />
 </StackPanel>
