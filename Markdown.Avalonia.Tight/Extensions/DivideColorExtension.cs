@@ -66,13 +66,14 @@ namespace Markdown.Avalonia.Extensions
 
         public object? Convert(IList<object?> values, Type targetType, object? parameter, CultureInfo culture)
         {
+            var left = values[0];
             Color colL;
-            if (values[0] is ISolidColorBrush bl)
+            if (left is ISolidColorBrush bl)
                 colL = bl.Color;
-            else if (values[0] is Color cl)
+            else if (left is Color cl)
                 colL = cl;
             else
-                return values[0];
+                return left is IBrush ? left : AvaloniaProperty.UnsetValue;
 
             Color colR;
             if (values[1] is ISolidColorBrush br)
@@ -80,7 +81,7 @@ namespace Markdown.Avalonia.Extensions
             else if (values[1] is Color cr)
                 colR = cr;
             else
-                return values[0];
+                return left as IBrush ?? new SolidColorBrush(colL);
 
             static byte Calc(byte l, byte r, double d)
                 => (byte)(l * (1 - d) + r * d);
